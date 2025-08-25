@@ -1,0 +1,121 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #414066;
+}
+#input-text{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.to-do{
+    background-color: #00ff22;
+    padding: 2rem;
+    margin-top: 3rem;
+    border: none;
+    border-radius: 2rem;
+    position: relative;
+}
+.heading{
+    text-align: center;
+    font-size: 2rem;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    font-weight: bold;
+}
+.text{
+    margin-top: 2rem;
+}
+.text .title{
+    width: 400px;
+    height: 50px;
+    border: none;
+    font-size: 1rem;
+    background-color: #f2efef;
+    padding: 0.5rem;
+    display: block;
+}
+.text .content{
+    width: 400px;
+    height: 50px;
+    border: none;
+    font-size: 1rem;
+    background-color: #fefefe;
+    padding: 0.5rem;
+    display: block;
+}
+.text .btn{
+    padding: 10px;
+    border: none;
+    border-radius: 1rem;
+    color: black;
+    font-size: 2rem;
+    margin-top: 5px;
+    position: absolute;
+    right: 2rem;
+    border: 1px solid black;
+    background-color: #fff;
+}
+.text .btn:hover{
+    opacity: 0.5;
+    cursor: pointer;
+}
+/* ///////////////////////////////////////////////// */
+
+/* #store{
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    margin-top: 3rem;
+} */
+.container{
+    margin-top: 5rem;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+}
+.to-do-store{
+    background-color: #00ff22;
+    list-style-type: none;
+    padding: 30px;
+    font-size: 2rem;
+    display: inline-block;
+    border-radius: 1rem;
+    margin: 10px;
+    position: relative;
+}
+.to-do-store .delete-btn{
+    padding: 10px;
+    border: none;
+    border-radius: 1rem;
+    color: black;
+    font-size: 2rem;
+    margin-top: 5px;
+    position: absolute;
+    right: 10px;
+    border: 1px solid black;
+    background-color: #fff;
+}
+
+.to-do-store .delete-btn:hover{
+    opacity: 0.5;
+    cursor: pointer;
+}
+.text .hide{
+    display: none;
+}
+footer{
+    font-size: 1.5rem;
+    font-weight: bold;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    color: #ddd;
+    position: absolute;
+    bottom: 10px;
+    width: 100%;
+    text-align: center;
+}
+footer:hover{
+    cursor: pointer;
+}
